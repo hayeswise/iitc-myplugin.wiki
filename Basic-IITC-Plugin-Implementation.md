@@ -1,5 +1,5 @@
 #Introduction
-If you have some basic software development skills, you can probably develop your own [Ingress Intel Total Conversion (IITC)](https://iitc.me/) plugin.  This wiki describes the essential elements of an IITC plugin.  You can use the My Plugin example as a skeleton for developing your own IITC plugin. I also recommend that you look at other IITC plugins as well -- one or more of them might have the bits of code that will help you achieve your goals.
+If you have some basic software development skills, you can probably develop your own [Ingress Intel Total Conversion (IITC)](https://iitc.me/) plugin.  This wiki describes the essential elements of an IITC plugin.  You can use the [My Plugin](https://github.com/hayeswise/iitc-myplugin/blob/master/myplugin.user.js) example as a skeleton for developing your own IITC plugin. I also recommend that you look at other IITC plugins as well -- one or more of them might have the bits of code that will help you achieve your goals.
 
 This introduction assumes your developing outside of the IITC development environment.  Consider using the IITC development environment if you want to you plugin to be part of the standard IITC distribution.
  
