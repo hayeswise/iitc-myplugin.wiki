@@ -76,6 +76,9 @@ You can read more about the metadata keys and values at the Greasemonkey Wiki, (
 
 # Additional Topics
 
+## Minimizing Ingress Server Load
+When developing your scripts, you want to minimize the impact on the Ingress servers.  Ingress server logs should detect no more additional activity than what a person would typically be being doing. I recommend that you read the [IITC FAQ](http://iitc.jonatkins.com/?page=faq).  If you search around, you can find an email sent to one plugin author to stop using his/her plugin or risk an account ban.
+
 ## Useful Global Attributes and Methods
 ...`windows.portals`, etc...
 
