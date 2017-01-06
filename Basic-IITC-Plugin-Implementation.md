@@ -62,7 +62,24 @@ Choose a unique `@namespace` (which can be any value).  The combination of the n
 
 You can read more about the metadata keys and values at the Greasemonkey Wiki, (Metadata Block)[https://wiki.greasespot.net/Metadata_Block] page.
 
-## wrapper method
+<a name="wrapper"></a>
+
+## wrapper(plugin_info)
+Closure function for Portals-in-Polygon.
+<br>
+Standard IITC wrapper pattern used to create the plugin's closure when
+"installed" using `document.createElement("script".appendChild(document.createTextNode('('+ wrapper +')('+JSON.stringify(info)+');'));`
+.script={version: GM_info.script.version, name: GM_info.script.name, description: GM_info.script.description}
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| plugin_info | <code>Object</code> | Object containing Greasemonkey/Tampermonkey information about the plugin. |
+| plugin_info.script | <code>string</code> | Greasemonkey/Tampermonkey information about the plugin. |
+| plugin_info.script.version | <code>string</code> | GM_info.script.version. |
+| plugin_info.script.name | <code>string</code> | GM_info.script.name. |
+| plugin_info.script.description | <code>string</code> | GM_info.script.description. |
 
 ## Context for Plugin
 
